@@ -6,6 +6,8 @@ Concevez un petit chatbot basé sur un **modèle RAG**. Vous utiliserez un jeu d
 
 🚨🚨🚨**Aller voir la video dans le dossier Video**🚨🚨🚨
 
+Pour faire l'intéralité de ce projet (Code, Vidéo, compréhension,etc.) j'ai mis **1 jour** entier. 
+
 ---
 
 ### Code LLM :  
