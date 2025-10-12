@@ -23,6 +23,12 @@ J'ai utiliser la library LangChain que je ne connaissais pas du tout. Pour appre
 
 Pour changer le document, il faut changer CHEMIN_PDF et DOCUMENT_PDF !
 
+Pour la partie avec la recherche de similarité pour donner les bons chunks au LLM, on procède comme ça :
+Quand vous posez une question :
+Votre question est aussi vectorisée
+On calcule la similarité entre le vecteur de votre question et tous les vecteurs des chunks
+On récupère les k chunks les plus similaires (typiquement k=3 à 5)
+
 ---
 
 ### PDF :
