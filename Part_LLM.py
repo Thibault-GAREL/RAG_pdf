@@ -6,7 +6,7 @@ Model_LLM = "mistral"
 # ======================================= Partie Ollama : Déjà travaillé dessus précédament =======================================
 class OllamaLLM(LLM):
     model: str = Model_LLM
-    base_url: str = "http://localhost:11434/api/generate"
+    base_url: str = "http://localho st:11434/api/generate"
 
     @property
     def _llm_type(self):

@@ -8,7 +8,7 @@ import Part_Embedding
 def poser_question(qa_chain, question, question_prompt, afficher_sources=False):
     print(f"\nQuestion: \n<<{question}>>\n")
 
-    result = qa_chain.invoke({"query": question_prompt})
+    result = qa_chain.invoke({"query": question_prompt}) # Partie qui génère la réponse / sélection le chunk et génère un réponse avec mon LLM en local !
     reponse = result['result']
 
     print(f"Réponse: \n{reponse}\n")
